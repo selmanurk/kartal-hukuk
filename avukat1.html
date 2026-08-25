@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="tr"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-fixed-variant": "#2a624d",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#bdffdf",
+              "surface-container-highest": "#d7ece4",
+              "surface": "#f4fffb",
+              "on-surface-variant": "#45524c",
+              "on-tertiary-container": "#b6924c",
+              "surface-container-low": "#e9fdf6",
+              "primary-fixed-dim": "#bdffdf",
+              "surface-container": "#e3f8f0",
+              "on-error": "#ffffff",
+              "on-secondary-container": "#527267",
+              "error-container": "#ffdad6",
+              "on-tertiary": "#ffffff",
+              "outline-variant": "#c5d4cd",
+              "on-primary": "#ffffff",
+              "inverse-on-surface": "#e6fbf3",
+              "on-primary-container": "#86eea4",
+              "primary-fixed": "#e0ffe0",
+              "on-secondary-fixed-variant": "#35534a",
+              "on-error-container": "#93000a",
+              "on-background": "#11231d",
+              "surface-container-lowest": "#ffffff",
+              "secondary": "#4c6c61",
+              "tertiary-container": "#402c00",
+              "tertiary-fixed": "#ffdea5",
+              "background": "#f4fffb",
+              "surface-container-high": "#ddeff2",
+              "outline": "#76837c",
+              "error": "#ba1a1a",
+              "secondary-fixed": "#cfe6f2",
+              "inverse-surface": "#263832",
+              "tertiary": "#251800",
+              "surface-bright": "#f4fffb",
+              "on-surface": "#11231d",
+              "on-primary-fixed": "#00673d",
+              "on-tertiary-fixed-variant": "#5d4201",
+              "surface-tint": "#1e4d3b",
+              "on-tertiary-fixed": "#261900",
+              "primary-container": "#1e4d3b",
+              "secondary-fixed-dim": "#b4d6ca",
+              "tertiary-fixed-dim": "#e9c176",
+              "on-secondary-fixed": "#07271e",
+              "secondary-container": "#cfe6f2",
+              "primary": "#1e4d3b",
+              "surface-variant": "#d7ece4",
+              "surface-dim": "#cfdec4"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Work Sans"],
+              "label": ["Work Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Work Sans', sans-serif; }
+        .font-serif { font-family: 'Newsreader', serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-slate-50/80 dark:bg-slate-950/80 backdrop-blur-lg shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center px-8 py-4 max-w-full mx-auto">
+<div class="text-2xl font-serif tracking-tighter text-[#1e4d3b] dark:text-slate-50">Sovereign Archive</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#1e4d3b] dark:hover:text-emerald-100 transition-colors font-body" href="#">Practice Areas</a>
+<a class="text-[#1e4d3b] dark:text-emerald-200 font-semibold border-b-2 border-amber-600 pb-1 font-body" href="#">Our Firm</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#1e4d3b] dark:hover:text-emerald-100 transition-colors font-body" href="#">Insights</a>
+<a class="text-slate-600 dark:text-slate-400 hover:text-[#1e4d3b] dark:hover:text-emerald-100 transition-colors font-body" href="#">Contact</a>
+</div>
+<button class="bg-[#1e4d3b] text-on-primary px-6 py-2.5 rounded-DEFAULT hover:bg-on-primary-fixed-variant transition-all duration-300 font-body text-sm font-medium tracking-wide">
+            Request Consultation
+        </button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative h-[614px] flex items-center overflow-hidden bg-primary-container">
+<div class="absolute inset-0 z-0 opacity-40">
+<img alt="Modern corporate office interior with glass walls" class="w-full h-full object-cover" data-alt="Modern corporate office interior with glass walls" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKeAFlUcp-sXNu7KxyqRnMXa-IHqXoWVEOMBE_ilbDVIp7O-eFhFymreTWCITtEj2IQZXgWj8SZZKJ4Ys_z5HxITtcrzTBP5i1XWqmWWEkLHjEj38-1MtrWDNBcls0_IMAJ4jzGFVzFRPowQyCnKONqLgg74q1Ci7eEeIYxiQ7ExXGyNCqJsiXb3oGMM69Lr6Wjw57eEpPcBJKXelaEufEJAoJqxzWsOfrYZHrVve1CQ9gByYtEk3AeS4GgtmBK4lj9J7zGF-3Zsfc"/>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-[#1e4d3b] via-[#1e4d3b]/80 to-transparent z-10"></div>
+<div class="container mx-auto px-8 relative z-20">
+<div class="max-w-3xl">
+<span class="text-tertiary-fixed-dim font-body uppercase tracking-[0.2em] text-sm mb-4 block">Hakkımızda</span>
+<h1 class="text-5xl md:text-7xl font-serif text-white leading-tight mb-6">Kurumsal Bir <br/><span class="italic">Mirasın Temelleri.</span></h1>
+<p class="text-xl text-slate-200 font-body max-w-xl leading-relaxed">Sovereign Archive, hukuki mükemmeliyet ve sarsılmaz güven ilkeleri üzerine inşa edilmiş bir kurumdur. Stratejik rehberliğimizle geleceğinizi güvence altına alıyoruz.</p>
+</div>
+</div>
+</section>
+<!-- Vision & Mission (Asymmetric Layout) -->
+<section class="py-24 bg-surface-container-low">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
+<div class="md:col-span-5">
+<h2 class="text-4xl font-serif text-[#1e4d3b] mb-8 leading-tight">Vizyonumuz: <br/>Sürdürülebilir Adalet</h2>
+<div class="space-y-6 text-on-surface-variant font-body leading-relaxed">
+<p>Globalleşen dünya düzeninde, hukuku sadece bir kurallar bütünü olarak değil, toplumsal ve ticari istikrarın teminatı olarak görüyoruz. Sovereign Archive olarak vizyonumuz, müvekkillerimize sadece bugünün çözümlerini değil, yarının güvenliğini sunan öncü bir hukuk disiplini oluşturmaktır.</p>
+<p>Her vaka, kurumsal hafızamızın ve profesyonel disiplinimizin bir parçasıdır. Geleneksel değerleri modern metodolojilerle birleştirerek, hukuki süreçlerde yeni standartlar belirliyoruz.</p>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7 mt-12 md:mt-0">
+<div class="relative">
+<div class="absolute -top-6 -left-6 w-24 h-24 bg-tertiary-fixed-dim/20 -z-10"></div>
+<img alt="Professional meeting room with wooden table" class="w-full aspect-[4/5] object-cover shadow-2xl rounded-DEFAULT" data-alt="Professional meeting room with wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAstn7tBP6LyCAZZYUdtSm9wp60csQeo2vtNMrVNTOuu9wRbF2jnQauCC7B5GSKa-irDor77BvNl2aZ0w_AWces4MTVUPE8qfL-FnbZ3Yq1TymExTkFkYC2MShsEtITzRzUhfXmay_LBj_xWupa9o9vL613sUZ4uC5Gy5K_qOsT7PWhxzENTqUz1foubIFhoNwJb7HLlCFL5motw8AyCPZqRB7ay_H3Gf01GVVVPzubLkgXMfYbno9t958EJKCamdjCE-_6FLh7JU8m"/>
+<div class="absolute -bottom-10 -right-10 bg-[#1e4d3b] p-12 hidden lg:block">
+<span class="text-tertiary-fixed-dim text-6xl font-serif block mb-2">25+</span>
+<span class="text-white font-body uppercase tracking-widest text-xs">Yıllık Deneyim</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Professional Approach (Bento Grid) -->
+<section class="py-24 bg-surface">
+<div class="container mx-auto px-8">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-serif text-[#1e4d3b] mb-4 italic text-center">Profesyonel Yaklaşımımız</h2>
+<div class="h-px w-24 bg-amber-600 mx-auto"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Column 1 -->
+<div class="bg-surface-container-lowest p-10 border-b-2 border-transparent hover:border-amber-600 transition-all duration-500 shadow-sm">
+<div class="text-amber-600 mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="gavel">gavel</span>
+</div>
+<h3 class="text-xl font-serif text-[#1e4d3b] mb-4">Hukuki Hassasiyet</h3>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed">Her detayda mutlak titizlik. Mevzuatın karmaşıklığını, müvekkillerimiz için yalın ve uygulanabilir stratejilere dönüştürüyoruz.</p>
+</div>
+<!-- Column 2 (Taller) -->
+<div class="bg-[#1e4d3b] p-10 text-white flex flex-col justify-between shadow-xl">
+<div>
+<div class="text-tertiary-fixed-dim mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="shield" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+<h3 class="text-xl font-serif mb-4">Sarsılmaz Güven</h3>
+<p class="text-slate-300 font-body text-sm leading-relaxed">Kurumsal sadakat ve gizlilik, tüm operasyonlarımızın merkezinde yer alır. Müvekkil verileri ve stratejik planlar, en yüksek standartlarda korunur.</p>
+</div>
+<div class="mt-8 pt-8 border-t border-white/10">
+<p class="italic font-serif text-lg opacity-80">"Güven, zamanla inşa edilen en değerli sermayemizdir."</p>
+</div>
+</div>
+<!-- Column 3 -->
+<div class="bg-surface-container-lowest p-10 border-b-2 border-transparent hover:border-amber-600 transition-all duration-500 shadow-sm">
+<div class="text-amber-600 mb-6">
+<span class="material-symbols-outlined text-4xl" data-icon="auto_graph">auto_graph</span>
+</div>
+<h3 class="text-xl font-serif text-[#1e4d3b] mb-4">Stratejik Planlama</h3>
+<p class="text-on-surface-variant font-body text-sm leading-relaxed">Sadece reaktif değil, proaktif çözümler. Olası riskleri henüz ortaya çıkmadan analiz ediyor ve önleyici hukuk mekanizmaları geliştiriyoruz.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Institutional History -->
+<section class="py-24 bg-surface-container">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+<div>
+<img alt="Law library with rows of books" class="w-full h-[400px] object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Law library with rows of books" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCvVD5rjQNa0da35Jt7KKU84OA93ps3sDkAc4IECvz_mkz6CR_sR_wry9rPucWmxl4Gd4b973uNNHtl3eRJNQuoiIM17clOQIzon3VOnB_7DDOjrayaKAf64Tt_9nZOnMTuzExJVCsAWbHb3s6G6NtCwHAi3MEkgpPNGW38TnhbgRmfbY6SuvVgOQorRp_EltsE0TiZPklSOy5mTS78-2zPDR0ntR2iUgEsfhMISBeDzU30hsHTpjNc1OclQ_pcInXrpc2skFz2v9dx"/>
+</div>
+<div>
+<h2 class="text-4xl font-serif text-[#1e4d3b] mb-8 leading-tight">Kurumsal Geçmişimiz ve Geleceğimiz</h2>
+<p class="text-on-surface-variant font-body mb-6 leading-relaxed">Kuruluşumuzdan bu yana, Sovereign Archive ismi disiplinli çalışma ve etik değerlerle özdeşleşmiştir. Bir şahıs firması olmanın ötesinde, kurumsal bir kimlik ve sistemli bir çalışma prensibiyle hareket ediyoruz.</p>
+<ul class="space-y-4 font-body text-on-surface text-sm">
+<li class="flex items-center gap-4">
+<span class="w-2 h-2 bg-amber-600"></span>
+<span>Kurumsal Yönetişim Standartları</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="w-2 h-2 bg-amber-600"></span>
+<span>Sektörel İhtisaslaşma Grupları</span>
+</li>
+<li class="flex items-center gap-4">
+<span class="w-2 h-2 bg-amber-600"></span>
+<span>Teknoloji Destekli Hukuki Altyapı</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-[#1e4d3b] dark:bg-emerald-950 w-full border-t border-white/10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-12 py-16 w-full">
+<div class="md:col-span-1">
+<div class="text-xl font-serif text-amber-500 mb-6">Sovereign Archive</div>
+<p class="text-emerald-100/70 font-body text-sm leading-relaxed">Hukukun üstünlüğü ve profesyonel disiplin ile geleceği şekillendiriyoruz. Ankara'nın kalbinde, küresel standartlarda hizmet.</p>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-body font-semibold text-sm uppercase tracking-wider">Hızlı Erişim</h4>
+<ul class="space-y-2">
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Uzmanlık Alanları</a></li>
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Kurumsal Profil</a></li>
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Yayınlar</a></li>
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">İletişim</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-body font-semibold text-sm uppercase tracking-wider">Yasal</h4>
+<ul class="space-y-2">
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Gizlilik Politikası</a></li>
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Kullanım Şartları</a></li>
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Aydınlatma Metni</a></li>
+<li><a class="text-emerald-100/70 hover:text-white transition-colors text-sm font-body" href="#">Çerez Politikası</a></li>
+</ul>
+</div>
+<div class="space-y-4">
+<h4 class="text-white font-body font-semibold text-sm uppercase tracking-wider">Bize Ulaşın</h4>
+<p class="text-emerald-100/70 text-sm font-body">Söğütözü Mah. 2176. Sokak No:5, Çankaya/Ankara</p>
+<p class="text-emerald-100/70 text-sm font-body">+90 (312) 000 00 00</p>
+<div class="flex space-x-4 pt-4">
+<a class="text-amber-500 hover:text-amber-400 transition-colors" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-amber-500 hover:text-amber-400 transition-colors" href="#"><span class="material-symbols-outlined">mail</span></a>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 px-12 py-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<span class="text-emerald-100/50 text-xs font-body italic">© 2024 Sovereign Archive LLP. Tüm hakları saklıdır.</span>
+<div class="flex space-x-6">
+<span class="text-emerald-100/50 text-xs font-body">Privacy Policy</span>
+<span class="text-emerald-100/50 text-xs font-body">Terms of Service</span>
+<span class="text-emerald-100/50 text-xs font-body">Disclaimer</span>
+<span class="text-emerald-100/50 text-xs font-body">Accessibility</span>
+</div>
+</div>
+</footer>
+</body></html>
